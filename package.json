@@ -19,7 +19,8 @@
     "watch": "tsc --watch",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "keywords": [
     "cli",

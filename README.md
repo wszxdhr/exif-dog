@@ -1,5 +1,7 @@
 # EXIF Dog
 
+bash grab.sh  # fetch runtime deps
+
 一个基于 TypeScript 的 Node.js 命令行工具,用于处理和修正 EXIF 数据。
 
 ## 项目结构
